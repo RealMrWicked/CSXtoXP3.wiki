@@ -65,27 +65,3 @@ macro.ks - ? (1 File)
 An example of a few files from the scenario folder can be found below:
 
 ![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/Scenario-Folder-Inside.png)
-
-
-## The Conversion
-Step 1 - Download and install the latest version of [Python](https://www.python.org/downloads).
- 
-Step 2 - Download the yosuga.csx file from the [Discord server](https://discord.com/invite/zTnGA5p).
-
-Step 3 - Use the CSX extractor/importer to decrypt the csx file into various .utf files. *[Check CSX Section Above](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/_new#decrypting-the-csx-file)
-
-Step 4 - Extract the folders from the data.xp3 file. *[Check XP3 Section Above](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/_new#decrypting-the-xp3-file)
-
-Step 5 - Place the converter.py and the .utf files into the scenario folder.
-
-Step 6 - Open a command prompt window in the scenario folder and type the command **py converter.py**, the script will run and there will be a menu with various options. Select option 1 “Combine various .utf files into hundreds of chapter files”, check to ensure that the script created a few hundred .txt files (in the case of Yosuga no Sora its 305 files).
-
-Step 7 - After the first conversion, the script will re-run itself and then ask you for input again. Select option 2 “Convert the hundreds of chapter files into KiriKiri files.”
-
-NOTE: If there are any errors produced by the script be sure to google them, sometimes characters that cannot be encoded are found and must be removed manually.
-
-Step 8 - Open the files and check that the data transferred properly, this can be determined if the final section (@Hitret) has text above it.
-
-NOTE: The file 00_a030.ks, randomly had @Hitret id=39463, this caused the sequencing for the lines after it to be incorrect, however it was only for that file. 
-
-Step 9 - Play the game and then align the text so that it is not all in one line and is not falling off the edge.
