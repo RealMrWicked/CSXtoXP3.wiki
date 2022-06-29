@@ -12,7 +12,7 @@ Place the yosuga.csx/Haruka.csx file into the new folder, then open a command pr
 
 ![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/CSXTool-2.png)
 
-Once Command Prompt is open, simply type the command **csx.exe "filename" export-no-names** replacing "filename" with either yosuga.csx or Haruka.csx respectivly, after this has finished you will see that many new files have been created.
+Once Command Prompt is open, simply type the command **csx.exe "filename" export-no-names** replacing "filename" with either yosuga.csx or Haruka.csx respectively, after this has finished you will see that many new files have been created.
 
 ![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/CSXTool-3.png)
 
@@ -65,3 +65,20 @@ macro.ks - ? (1 File)
 An example of a few files from the scenario folder can be found below:
 
 ![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/Scenario-Folder-Inside.png)
+
+## Encrypting the XP3 File
+
+To re-encrypt the files into a data.xp3 file simply reverse the process that was done in the decrypting process. Firstly navigate to the folder that has the four files (presumably with the newly replaced scenario folder), select them, right click and click "create archive".
+
+![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/GarBro-4.png)
+
+Then a menu will appear with various settings ensure they are as follow:  
+Archive Name - data.xp3  
+Archive Format - XP3  
+Version - 2  
+Encryption Scheme - Yome no Imouto to no In’ai  
+Be sure to also tick the 3 check boxes.
+
+![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/GarBro-5.png)
+
+Once there is no errors GARbro should have just created the data.xp3 file, if the name is incorrect you can always rename it to whatever you want. If there were any errors, try repeating the steps again.
