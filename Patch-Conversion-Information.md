@@ -52,15 +52,24 @@ After that another menu will pop-up, point it to where you want the files to ext
 
 Now that the files are extracted, we will just be focusing on the scenario folder for the conversion.  
 
-The scenario folder contains 306 files which are organized in such a manner:  
+The scenario folder for Yosuga no Sora contains 306 files which are organized in such a manner:  
 00_a001.ks - 00_a034.ks – Sora's Route (47 Files)  
 00_b001.ks - 00_b034.ks – Nao's Route (66 Files)  
 00_c001.ks - 00_c036.ks – Akira's Route (66 Files)  
 00_d001.ks - 00_d044.ks – Kazuha's Route (56 Files)  
 00_e001.ks - 00_e037.ks – Mokota's Route (50 Files)  
-00_g001.ks - 00_g003.ks – ? (4 Files)  
+00_g001.ks - 00_g003.ks – Motoka's Route (4 Files)  
 00_z001.ks - 00_z015.ks – Introduction/Common Route (16 Files)  
-macro.ks - ? (1 File)
+macro.ks - Control file. (1 File)
+
+The scenario folder for Haruka na Sora contains 114 files which are organized in such a manner:  
+00_a001.ks - 00_a022.ks – Kozue's Route (35 Files)  
+00_g001.ks - 00_g025.ks – Yahiro's Route (29 Files)  
+00_h001.ks - 00_h032.ks – Sora's Route (42 Files) 
+countdown.ks - The Countdown Scenario (1 File)
+karaoke.ks - The Karaoke Scenario (1 File)
+macro.ks - Control file. (1 File)
+web01.ks - web06.ks - Web Dramas (6 File)
 
 An example of a few files from the scenario folder can be found below:
 
