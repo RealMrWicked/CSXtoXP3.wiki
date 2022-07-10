@@ -1,14 +1,16 @@
 ## Purchase and Download
 
-Step 0 - I highly recommend you use a translation extension in your browser to make it easier to understand what you are doing.
+Step 0 - Ensure you have all needed prerequisites by following [this guide](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/Prerequisites-To-Install-and-Play-Any-of-The-Games). 
 
-Step 1 - Click the respect link to visit the download page for the respective game.
+Step 1 - Click the link to visit the download page for the respective game.
 
 [Yosuga no Sora](https://dlsoft.dmm.co.jp/detail/cuffs_0010)
 
 [Haruka na Sora](https://dlsoft.dmm.co.jp/detail/cuffs_0011)
 
 [Both Games](https://dlsoft.dmm.co.jp/detail/cuffs_0014pack)
+
+Note: I highly recommend using a translation extension in your browser to make it easier to understand what you are doing.
 
 Step 2 - Make an account by hovering your mouse over the user icon and then clicking the big yellow icon.
 
