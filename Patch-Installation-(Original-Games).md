@@ -1,5 +1,7 @@
 ## Yosuga no Sora Installation
 
+Step 0 - Ensure you have all needed prerequisites by following [this guide](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/Prerequisites-To-Install-and-Play-Any-of-The-Games). 
+
 Step 1 - Extract the files from the DVD-ROM to the desktop.
 
 Step 2 - Open the folder that contains the game and double click on the "setup.exe" file and run through the installer but pressing the go right (N) button (seen in the pictures below).
