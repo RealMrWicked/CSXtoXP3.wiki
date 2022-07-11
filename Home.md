@@ -4,7 +4,7 @@ Welcome to this wiki is meant to simply layout various guides relating to the Yo
 
 Follow the links below to various useful articles:
 
-### [Prerequisites To Install and Play Any of The Games](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/Prerequisites-To-Install-and-Play-Any-of-The-Games) - A list of things that must be done in order to play of the games.
+### [Prerequisites To Install and Play Any of The Games](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/Prerequisites-To-Install-and-Play-Any-of-The-Games) - A list of things that must be done in order to play any of the games.
 
 ### [Purchasing, Download, Installing and Patching The Digital Games](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/Purchasing,-Download,-Installing-and-Patching-The-Digital-Games) - A guide on how to purchase, download, install and patch the new (digital) versions of the games.
 
