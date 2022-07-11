@@ -10,6 +10,6 @@ Follow the links below to various useful articles:
 
 ### [Patch Installation - (Original Game)](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/Patch-Installation-(Original-Games)) - A guide on how to install and patch the original versions of the games.
 
-### [Patch Conversion Information](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/Patch-Conversion-Information) - Detailed technical information on how the patch files.
+### [Patch Conversion Information](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/Patch-Conversion-Information) - Detailed technical information on how to convert the patch files.
 
 
