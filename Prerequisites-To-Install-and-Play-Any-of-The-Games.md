@@ -28,9 +28,7 @@ Step 6 – Another menu should follow, ensure you select the Language pack optio
 
 ## Locale Change
 
-This can be done by either changing your locale in the windows settings or using a program called “Locale Emulator”.
-
-### Method 1 – Windows Settings
+Note: The digital versions of the games DO NOT SUPPORT the use of any location emulation software (such as Locale Emulator) I suggest you follow the guide below to change in using windows built in settings.
 
 Step 1 - Press the windows key and type "Control Panel".
 
@@ -52,34 +50,8 @@ Step 5 - A new section will be displayed, under the section "Language for non-Un
 
 ![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/Installation-Guide11.png)
 
-Step 6 - Change the current system locale to Japanese (Japan), click ok and close out of all menus.
+Step 6 - Change the current system locale to Japanese (Japan), click ok, close out of all menus and then restart the computer when prompted.
 
 Note: DO NOT TICK the "Beta: Use Unicode UTF-8 for worldwide language support" box.
 
 ![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/Installation-Guide12.png)
-
-### Method 2 – Locale Emulator
-
-Step 1 – Download the [latest release](https://github.com/xupefei/Locale-Emulator/releases) of program (version 2.5.0.1 at the type of posting).
-
-![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/Installation-Guide13.png)
-
-Step 2 – Extract the file to your downloads folder using the built-in windows extractor or [7-zip](https://www.7-zip.org/) or [WinRAR](https://www.rarlab.com/download.htm).
-
-![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/Installation-Guide14.png)
-
-Step 3 – Open the extracted folder and double click on the “LEInstall.exe” file.
-
-![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/Installation-Guide15.png)
-
-Step 4 – A new menu will pop up, click on the option with the yellow and blue shield that says “Install for all users” and UAC (Universal Account Control or Admin prompt) will appear, grant the program administrative rights.
-
-![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/Installation-Guide16.png)
-
-Step 5 – Then click the button at the bottom that says “Edit global profile list”.
-
-![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/Installation-Guide17.png)
-
-Step 6 – Ensure that the locale in the menu is set to Japanese (Japan), it is normally set by default but just double check and then click save.
-
-![](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/blob/main/Pictures/Installation-Guide18.png)
