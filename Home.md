@@ -12,4 +12,6 @@ Follow the links below to various useful articles:
 
 ### [Patch Conversion Information](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/Patch-Conversion-Information) - Detailed technical information on how to convert the patch files.
 
+### [Yosuga no Sora on Android](https://github.com/TheRealMrWicked/Yosuga-no-Sora-Patch-Conversion/wiki/Yosuga-no-Sora-on-Android) - Guide on how to play Yosuga no Sora/Haruka na Sora on Android.
+
 
